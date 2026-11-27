@@ -23,7 +23,7 @@ export default function RootLayout({ children }) {
     >
       <body className={`min-h-full flex flex-col ${outFit.className}`}>
         <Navbar></Navbar>
-        <main>{children}</main>
+        <main className="w-11/12 mx-auto">{children}</main>
         <Footer></Footer>
       </body>
     </html>
